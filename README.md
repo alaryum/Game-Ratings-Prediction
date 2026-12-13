@@ -29,4 +29,4 @@ Tags improve the average prediction, but most estimates still miss by more than 
 
 - [baseline.py](baseline.py) builds the grouped split, fits the model on the training rows and evaluates both predictions.
 - [Tests](tests/test_baseline.py) check group separation, array alignment, missing values, duplicate columns and the five-point boundary.
-- [prediction_code.ipynb](prediction_code.ipynb) preserves the original preprocessing, neural network and interactive experiments. It uses older local paths and optional dependencies. Start with the standalone script above for a reproducible run.
+- [prediction_code.ipynb](prediction_code.ipynb) opens with the NumPy comparison. The original neural network and desktop experiments follow in a separate section. Only those later cells need the optional packages in [requirements-research.txt](requirements-research.txt).
